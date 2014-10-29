@@ -4,7 +4,7 @@
 
 [Class diagram](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-3-Class-diagram)
 
- * API module
+ - [API module](https://github.com/openaid-IATI/OIPA/wiki/API-module)
  - IATI module
  - IATI synchroniser module
  - Cache module
