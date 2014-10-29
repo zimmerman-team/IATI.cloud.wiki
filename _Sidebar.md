@@ -5,7 +5,7 @@
 [Class diagram](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-3-Class-diagram)
 
  - [API module](https://github.com/openaid-IATI/OIPA/wiki/API-module)
- - IATI module
+ - [IATI module](https://github.com/openaid-IATI/OIPA/wiki/IATI-module)
  - IATI synchroniser module
  - Cache module
  - Currency converter module
