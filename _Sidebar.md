@@ -1,4 +1,4 @@
-**Conceptual DB model (EERD)**
+[Conceptual DB model (EERD)](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-1-Conceptual-DB-model-(EERD))
 
 **Database implementation model**
 
