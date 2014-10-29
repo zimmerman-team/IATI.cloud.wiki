@@ -1,1 +1,39 @@
-test
+**Conceptual DB model (EERD)**
+
+**Database implementation model**
+
+**Class diagram**
+
+ * API module
+ - IATI module
+ - IATI synchroniser module
+ - Cache module
+ - Currency converter module
+ - Geodata module
+ - Indicator module
+
+**Sequence diagrams**
+
+ - IATI - Update total budget
+ - IATI - Update organization names
+ - IATI synchroniser - Parse single IATI source
+
+**Misc**
+
+ - Speed optimisation
+ - Windows mysql-python module error
+ - API calls Unhabitat Global Indicators
+ - OIPA Wordpress PHP clients
+ - Loggen v d parser
+ - Update oipa v1 activities
+
+**Installation**
+
+ - OIPA docs 6 Installation guide
+ - Clean OS Debian 7 install
+
+**Admin docs**
+
+**Manual indicator data updating OIPAv2 1**
+
+**How to make API calls to get indicator data**
