@@ -2,7 +2,7 @@
 
 [Database implementation model](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-2-Database-implementation-model)
 
-**Class diagram**
+**Class diagram**[Class diagram](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-3-Class-diagram)
 
  * API module
  - IATI module
