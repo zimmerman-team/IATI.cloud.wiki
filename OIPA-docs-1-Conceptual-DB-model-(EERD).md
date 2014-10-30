@@ -1,1 +1,1 @@
-![Conceptual DB model (EERD)](http://www.assembla.com//spaces/oipa/documents/ct65ewJOGr44_cacwqjQWU/download/ct65ewJOGr44_cacwqjQWU)
+[[images/EEROIPAv2105-02-14.png|alt=OIPA docs 1 Conceptual DB model (EERD)]]
