@@ -32,7 +32,7 @@
  - [Installation guide](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-6-Installation-guide)
  - [Clean OS Debian 7 install](https://github.com/openaid-IATI/OIPA/wiki/Clean-OS-Debian-7-install)
 
-**Admin docs**
+[Admin docs](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-7-Admin-docs)
 
 **Manual indicator data updating OIPAv2 1**
 
