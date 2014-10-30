@@ -34,6 +34,6 @@
 
 [Admin docs](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-7-Admin-docs)
 
-**Manual indicator data updating OIPAv2 1**
+[Manual indicator data updating OIPAv2 1](https://github.com/openaid-IATI/OIPA/wiki/Manual-indicator-data-updating-OIPAv2-1)
 
 **How to make API calls to get indicator data**
