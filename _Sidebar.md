@@ -10,7 +10,7 @@
  - [Cache module](https://github.com/openaid-IATI/OIPA/wiki/Cache-module)
  - Currency converter module
  - [Geodata module](https://github.com/openaid-IATI/OIPA/wiki/Geodata-module)
- - Indicator module
+ - [Indicator module](https://github.com/openaid-IATI/OIPA/wiki/Indicator-module)
 
 **Sequence diagrams**
 
