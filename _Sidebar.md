@@ -12,7 +12,7 @@
  - [Geodata module](https://github.com/openaid-IATI/OIPA/wiki/Geodata-module)
  - [Indicator module](https://github.com/openaid-IATI/OIPA/wiki/Indicator-module)
 
-**Sequence diagrams**
+[Sequence diagrams](https://github.com/openaid-IATI/OIPA/wiki/Sequence-diagrams)
 
  - IATI - Update total budget
  - IATI - Update organization names
