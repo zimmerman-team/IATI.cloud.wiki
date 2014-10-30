@@ -1,1 +1,1 @@
-![IATI-Update total budget](http://www.assembla.com//spaces/oipa/documents/aNEcewKJKr47RcacwqjQWU/download/aNEcewKJKr47RcacwqjQWU)
+[[images/ScreenShot2014-02-10at10.45.40AM.png|alt=update total budget]]
