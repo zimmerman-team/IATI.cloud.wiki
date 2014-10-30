@@ -30,7 +30,7 @@
 **Installation**
 
  - [Installation guide](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-6-Installation-guide)
- - Clean OS Debian 7 install
+ - [Clean OS Debian 7 install](https://github.com/openaid-IATI/OIPA/wiki/Clean-OS-Debian-7-install)
 
 **Admin docs**
 
