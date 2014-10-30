@@ -29,7 +29,7 @@
 
 **Installation**
 
- - OIPA docs 6 Installation guide
+ - [Installation guide](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-6-Installation-guide)
  - Clean OS Debian 7 install
 
 **Admin docs**
