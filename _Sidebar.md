@@ -22,7 +22,7 @@
 
  - Speed optimisation
  - [Windows mysql-python module error](https://github.com/openaid-IATI/OIPA/wiki/Windows-mysql-python-module-error)
- - API calls Unhabitat Global Indicators
+ - [API calls Unhabitat Global Indicators](https://github.com/openaid-IATI/OIPA/wiki/API-calls-Unhabitat-Global-Indicators)
  - OIPA Wordpress PHP clients
  - Loggen v d parser
  - Update oipa v1 activities
