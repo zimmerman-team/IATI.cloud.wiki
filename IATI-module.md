@@ -1,1 +1,1 @@
-![IATI module](http://www.assembla.com//spaces/oipa/documents/aMiLH-J04r47lcacwqjQXA/download/aMiLH-J04r47lcacwqjQXA)
+[[images/ScreenShot2014-02-06at5.45.15PM.png|alt=IATI module]]
