@@ -48,7 +48,7 @@ This function generated the listing pagination HTML based on the meta informatio
 **wp_get_activity($identifier):**
 
 This function retrieves specific activity data based on the provided identifier. All of this information is passed to the Project detail template and is visualized according to the template design.
-
+***
 This summarizes the server-side functions that visualize activities and filters on a page load. All of the above functionalities are backed-up by Javascript functions that perform search requests based on filters, visualize the results returned from the API and as well perform certain graphical representation of the data.
 
 In order for the JS to make search requests there is a server side php file that is AJAX loaded when a filter is selected. The file is called ajax_search.php and it takes as parameters the selected filters, it creates a search request to the API and then it returns to the JS json encoded the result.
