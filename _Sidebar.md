@@ -9,7 +9,7 @@
  - [IATI synchroniser module](https://github.com/openaid-IATI/OIPA/wiki/IATI-synchroniser-module)
  - [Cache module](https://github.com/openaid-IATI/OIPA/wiki/Cache-module)
  - Currency converter module
- - Geodata module
+ - [Geodata module](https://github.com/openaid-IATI/OIPA/wiki/Geodata-module)
  - Indicator module
 
 **Sequence diagrams**
