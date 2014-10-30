@@ -1,1 +1,1 @@
-![Database implementation model](http://www.assembla.com//spaces/oipa/documents/bGDHDWJOGr44HCacwqjQXA/download/bGDHDWJOGr44HCacwqjQXA)
+[[images/OIPADBmodelv0.3.png|alt=Database implementation model]]
