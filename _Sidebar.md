@@ -7,7 +7,7 @@
  - [API module](https://github.com/openaid-IATI/OIPA/wiki/API-module)
  - [IATI module](https://github.com/openaid-IATI/OIPA/wiki/IATI-module)
  - [IATI synchroniser module](https://github.com/openaid-IATI/OIPA/wiki/IATI-synchroniser-module)
- - Cache module
+ - [Cache module](https://github.com/openaid-IATI/OIPA/wiki/Cache-module)
  - Currency converter module
  - Geodata module
  - Indicator module
