@@ -1,1 +1,1 @@
-![IATI-Update organisation names](http://www.assembla.com//spaces/oipa/documents/a4DFTAKJKr44oKacwqjQWU/download/a4DFTAKJKr44oKacwqjQWU)
+[[images/ScreenShot2014-02-10at10.48.27AM.png|update organisation names]]
