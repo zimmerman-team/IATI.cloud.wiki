@@ -14,7 +14,7 @@
 
 [Sequence diagrams](https://github.com/openaid-IATI/OIPA/wiki/Sequence-diagrams)
 
- - IATI - Update total budget
+ - [IATI - Update total budget](https://github.com/openaid-IATI/OIPA/wiki/IATI-Update-total-budget)
  - IATI - Update organization names
  - IATI synchroniser - Parse single IATI source
 
