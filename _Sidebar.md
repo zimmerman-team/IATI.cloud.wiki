@@ -16,7 +16,7 @@
 
  - [IATI - Update total budget](https://github.com/openaid-IATI/OIPA/wiki/IATI-Update-total-budget)
  - [IATI - Update organization names](https://github.com/openaid-IATI/OIPA/wiki/IATI-Update-organisation-names)
- - IATI synchroniser - Parse single IATI source
+ - [IATI synchroniser - Parse single IATI source](https://github.com/openaid-IATI/OIPA/wiki/IATI-synchroniser---Parse-single-IATI-source)
 
 **Misc**
 
