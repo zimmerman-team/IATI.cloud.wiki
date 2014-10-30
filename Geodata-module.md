@@ -1,1 +1,1 @@
-![Geodata module](http://www.assembla.com//spaces/oipa/documents/dl6wTiJ5ar44TracwqjQXA/download/dl6wTiJ5ar44TracwqjQXA)
+[[images/ScreenShot2014-02-07at1.42.45AM.png|alt=geodata module]]
