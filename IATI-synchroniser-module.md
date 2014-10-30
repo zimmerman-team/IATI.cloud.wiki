@@ -1,1 +1,1 @@
-![IATI synchroniser module](http://www.assembla.com//spaces/oipa/documents/cO2_nqJ5ar45RdacwqjQWU/download/cO2_nqJ5ar45RdacwqjQWU)
+[[images/ScreenShot2014-02-07at1.41.33AM.png|alt=IATI synchroniser module]]
