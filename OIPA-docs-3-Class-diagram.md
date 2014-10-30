@@ -1,1 +1,1 @@
-![Class diagram](http://www.assembla.com//spaces/oipa/documents/bxJ0tSJ5er46K0acwqjQYw/download/bxJ0tSJ5er46K0acwqjQYw)
+[[images/ClassDiagram1.jpg|alt=class diagram]]
