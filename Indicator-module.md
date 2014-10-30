@@ -1,1 +1,1 @@
-![Indicator module](http://www.assembla.com//spaces/oipa/documents/dF1dVyJ5ar45RdacwqjQWU/download/dF1dVyJ5ar45RdacwqjQWU)
+[[images/ScreenShot2014-02-07at1.43.23AM.png|alt=indicator module]]
