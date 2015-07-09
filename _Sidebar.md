@@ -25,5 +25,7 @@
  - [Clean OS Debian 7 install](https://github.com/openaid-IATI/OIPA/wiki/Clean-OS-Debian-7-install)
  
 [Admin docs](https://github.com/openaid-IATI/OIPA/wiki/Admin-docs)
+
 [Manual indicator data updating OIPAv2 1](https://github.com/openaid-IATI/OIPA/wiki/Manual-indicator-data-updating-OIPAv2-1)  
+
 [How to make API calls to get indicator data](https://www.assembla.com/spaces/oipa/wiki/How_to_make_API_calls_to_get_indicator_data)
