@@ -1,12 +1,4 @@
-Server requirements:
- - Linux based OS
- - Python 2.7.x
- - MySQL 5.6 and up
- - Redis 2.8.9 and up (lower not tested). Running at the standard port 6379. (package redis-server)
- - Python libraries: virtualenv and pip
- - Geodjango libraries: binutils libproj-dev gdal-bin libgeos-3.4.2 libgeos-dev
- - Libxml libraries: libxml2-dev  libxslt1-dev python2.7-dev
-
+For server requirements, see this page.
 
 Clone OIPA, set-up a virtualenv and install python libraries
 
