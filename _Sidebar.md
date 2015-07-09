@@ -3,7 +3,7 @@
 
 
 **Installation**
- - [OIPA installation guide](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-6-Installation-guide)
+ - [OIPA installation guide](https://github.com/openaid-IATI/OIPA/wiki/OIPA-Installation-guide)
  - [Clean OS install (Ubuntu 14.04)](https://github.com/openaid-IATI/OIPA/wiki/Clean-OS-Debian-7-install)
 
 
