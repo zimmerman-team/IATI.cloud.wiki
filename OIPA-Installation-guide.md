@@ -8,50 +8,66 @@ Server requirements:
  - Libxml libraries: libxml2-dev  libxslt1-dev python2.7-dev
 
 
-Install OIPA:
-
-Add a new user to install a python virtual interpreter to.
-
-    adduser oipa
-
-Create the virtual interpreter and create / go to a folder to install OIPA in.
-
-    apt-get install python-virtualenv
-    cd /home/oipa/
-    virtualenv oipav21
-    cd oipav21
-    source bin/activate
-    cd /var/www/
-    mkdir oipav21
-    cd oipav21
-
-Clone OIPA from Github (preferably with ssh, example below uses https)
-
-    apt-get install git
-    git clone https://github.com/openaid-IATI/OIPA-V2.1.git
-    cd OIPA-V2.1/OIPA
-
-Install OIPA's used python libraries
-
-    pip install  --upgrade distribute
-    pip install -r requirements.txt
-
-Create local settings (MySQL settings etc.)
-
-    vim OIPA/local_settings.py
-
-For local settings advice and an update script, feel free to contact us via Twitter @zimmzimmerman 
-
-Create/synchronize the OIPA database tables
-
-    python manage.py syncdb
-
-Run the site via Apache or Nginx, dependable on your set-up
-
-Start the task queue with;
-
-    python manage.py supervisor
+Clone OIPA, set-up a virtualenv and install python libraries
 
 
+    git clone https://github.com/openaid-IATI/OIPA.git
+    sudo -u oipa virtualenv .env
+    sudo -u oipa .env/bin/pip install -r /OIPA/requirements.txt
+    sudo -u oipa .env/bin/pip install -r /OIPA/test_requirements.txt
+    sudo -u oipa echo "source ~/.env/bin/activate" >> .bashrc
 
+Create a database in mysql. 
+
+    mysql -u root -p
+    # type in the root password you set while installing mysql-server-5.6
+    CREATE USER 'oipa' IDENTIFIED BY 'yourpassword';
+    CREATE DATABASE IF NOT EXISTS oipa;
+    GRANT ALL PRIVILEGES ON oipa.* TO oipa@localhost IDENTIFIED BY 'oipa';
+    FLUSH PRIVILEGES;
+    EXIT;
+
+Create a `local_settings.py` file in the `/OIPA/OIPA/` folder including at least these configurations;
+
+    SECRET_KEY = '__SECRET_KEY__'
+
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.contrib.gis.db.backends.mysql',
+            'NAME': 'oipa',
+            'USER': 'oipa',
+            'PASSWORD': 'yourpassword',
+            'HOST': '127.0.0.1',
+            'OPTIONS': {
+                'init_command': 'SET storage_engine=INNODB;',
+            }
+        },
+    }
+    
+    STATIC_URL = '/static/'
+    
+    RQ_QUEUES = {
+        'default': {
+            'HOST': 'localhost',
+            'PORT': 6379,
+            'DB': 0,
+        },
+        'parser': {
+            'HOST': 'localhost',
+            'PORT': 6379,
+            'DB': 0,
+        }
+    }
+
+Sync the database, and create a user.
+
+    # Run syncdb
+    sudo -u oipa .env/bin/python /OIPA/manage.py syncdb --noinput
+    sudo -u oipa .env/bin/python /OIPA/manage.py loaddata /OIPA/etc/superuser.json
+
+
+Set up nginx/apache to your preferences and run OIPA on it. For guidelines on how to do this with nginx/uwsgi see [this page](http://uwsgi-docs.readthedocs.org/en/latest/tutorials/Django_and_nginx.html)
+
+
+Note; a full install script will be available soon. 
 
