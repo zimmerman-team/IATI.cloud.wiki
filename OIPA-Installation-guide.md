@@ -1,13 +1,14 @@
-For server requirements, see this page.
+For server requirements, see [Server requirements](https://github.com/openaid-IATI/OIPA/wiki/Server-requirements). To install OIPA on a virtual env, perform the following commands.
+
 
 Clone OIPA, set-up a virtualenv and install python libraries
-
-
+    
     git clone https://github.com/openaid-IATI/OIPA.git
     sudo -u oipa virtualenv .env
     sudo -u oipa .env/bin/pip install -r /OIPA/requirements.txt
     sudo -u oipa .env/bin/pip install -r /OIPA/test_requirements.txt
     sudo -u oipa echo "source ~/.env/bin/activate" >> .bashrc
+
 
 Create a database in mysql. 
 
@@ -62,4 +63,3 @@ Set up nginx/apache to your preferences and run OIPA on it. For guidelines on ho
 
 
 Note; a full install script will be available soon. 
-
