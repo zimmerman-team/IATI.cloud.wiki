@@ -21,7 +21,7 @@ The following commands are done to install packages.
     # redis
     sudo apt-get install -y redis-server
 
-Next, clone OIPA, set-up a virtualenv and install python libraries
+Clone OIPA, set-up a virtualenv and install python libraries
 
 
     git clone https://github.com/openaid-IATI/OIPA.git
@@ -30,7 +30,7 @@ Next, clone OIPA, set-up a virtualenv and install python libraries
     sudo -u oipa .env/bin/pip install -r /OIPA/test_requirements.txt
     sudo -u oipa echo "source ~/.env/bin/activate" >> .bashrc
 
-Next, create a database in mysql. 
+Create a database in mysql. 
 
     mysql -u root -p
     # type in the root password you set while installing mysql-server-5.6
@@ -40,7 +40,7 @@ Next, create a database in mysql.
     FLUSH PRIVILEGES;
     EXIT;
 
-Next, create a `local_settings.py` file in the `/OIPA/OIPA/` folder including at least these configurations;
+Create a `local_settings.py` file in the `/OIPA/OIPA/` folder including at least these configurations;
 
     SECRET_KEY = '__SECRET_KEY__'
 
@@ -72,18 +72,14 @@ Next, create a `local_settings.py` file in the `/OIPA/OIPA/` folder including at
         }
     }
 
-Next, sync the database, and create a user.
+Sync the database, and create a user.
 
     # Run syncdb
     sudo -u oipa .env/bin/python /OIPA/manage.py syncdb --noinput
     sudo -u oipa .env/bin/python /OIPA/manage.py loaddata /OIPA/etc/superuser.json
 
 
-Next, set up nginx/apache to your preferences and run OIPA on it. For guidelines on how to do this with nginx/uwsgi see [this page](http://uwsgi-docs.readthedocs.org/en/latest/tutorials/Django_and_nginx.html)
-
-
-
-
+Set up nginx/apache to your preferences and run OIPA on it. For guidelines on how to do this with nginx/uwsgi see [this page](http://uwsgi-docs.readthedocs.org/en/latest/tutorials/Django_and_nginx.html)
 
 
 Note; a full install script will be available soon. 
