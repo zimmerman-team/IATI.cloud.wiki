@@ -1,3 +1,4 @@
+**Diagrams**
 [Conceptual DB model (EERD)](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-1-Conceptual-DB-model-(EERD))
   
 [Database implementation model](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-2-Database-implementation-model)
@@ -19,13 +20,13 @@
 **Misc**
  - Speed optimisation
  - [API calls Unhabitat Global Indicators](https://github.com/openaid-IATI/OIPA/wiki/API-calls-Unhabitat-Global-Indicators)
+ - [Manual indicator data updating OIPAv2 1](https://github.com/openaid-IATI/OIPA/wiki/Manual-indicator-data-updating-OIPAv2-1) 
+ - [How to make API calls to get indicator data](https://www.assembla.com/spaces/oipa/wiki/How_to_make_API_calls_to_get_indicator_data)
 
 **Installation**
  - [Installation guide](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-6-Installation-guide)
  - [Clean OS Debian 7 install](https://github.com/openaid-IATI/OIPA/wiki/Clean-OS-Debian-7-install)
  
+**Admin interface**
 [Admin docs](https://github.com/openaid-IATI/OIPA/wiki/Admin-docs)
 
-[Manual indicator data updating OIPAv2 1](https://github.com/openaid-IATI/OIPA/wiki/Manual-indicator-data-updating-OIPAv2-1)  
-
-[How to make API calls to get indicator data](https://www.assembla.com/spaces/oipa/wiki/How_to_make_API_calls_to_get_indicator_data)
