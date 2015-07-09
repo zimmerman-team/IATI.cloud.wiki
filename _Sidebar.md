@@ -1,6 +1,5 @@
 **Admin interface**
-
-[Admin docs](https://github.com/openaid-IATI/OIPA/wiki/Admin-docs)
+ - [Admin docs](https://github.com/openaid-IATI/OIPA/wiki/Admin-docs)
 
 
 **Installation**
