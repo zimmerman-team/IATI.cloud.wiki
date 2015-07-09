@@ -20,3 +20,6 @@ The following commands are done to install packages.
 
     # redis
     sudo apt-get install -y redis-server
+
+
+Follow the instructions on installing OIPA given here.
