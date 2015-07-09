@@ -1,5 +1,7 @@
-[Conceptual DB model (EERD)](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-1-Conceptual-DB-model-(EERD))  
-[Database implementation model](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-2-Database-implementation-model)  
+[Conceptual DB model (EERD)](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-1-Conceptual-DB-model-(EERD))
+  
+[Database implementation model](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-2-Database-implementation-model)
+  
 [Class diagram](https://github.com/openaid-IATI/OIPA/wiki/OIPA-docs-3-Class-diagram)  
  - [API module](https://github.com/openaid-IATI/OIPA/wiki/API-module)
  - [IATI module](https://github.com/openaid-IATI/OIPA/wiki/IATI-module)
