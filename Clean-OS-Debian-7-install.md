@@ -1,55 +1,89 @@
-At Zimmerman & Zimmerman we installed OIPA on a bare install of OS Debian 7. The steps taken to get this server ready to install OIPA on it are given below.
+At Zimmerman & Zimmerman we install OIPA on a bare install of Ubuntu 14.04 . The steps taken to get this server ready to install OIPA on it are given below.
 
-Install OS Debian 7
 
-Create user
+The following commands are done to install packages.
 
-    adduser oipa
-    #prompt for password
-    chown users:oipa /home/oipa
+    #!/bin/bash
+    sudo apt-get update
 
-Install sudo
+    # git + python packages
+    sudo apt-get install -y git
+    sudo apt-get install -y python-dev build-essential python-virtualenv
+    sudo apt-get install -y libxml2-dev libxslt1-dev
 
-    apt-get install sudo
+    # mysql-5.6
+    sudo apt-get install -y libmysqld-dev
+    sudo apt-get install -y mysql-server-5.6
 
-Build essentials
+    # GEOS
+    sudo apt-get install -y binutils libproj-dev gdal-bin libgeos-3.4.2 libgeos-dev
 
-    apt-get install build-essential
+    # redis
+    sudo apt-get install -y redis-server
 
-Build and install MySQL 5.6 (mysql log file is in /data/mysql, fix I had to do: http://askubuntu.com/questions/102875/mysql-5-5-starts-and-then-instantly-stops )
+Next, clone OIPA, set-up a virtualenv and install python libraries
 
- - http://weblog.riywo.com/post/35522896526
 
-`sudo apt-get install libmysqlclient-dev`
+    git clone https://github.com/openaid-IATI/OIPA.git
+    sudo -u oipa virtualenv .env
+    sudo -u oipa .env/bin/pip install -r /OIPA/requirements.txt
+    sudo -u oipa .env/bin/pip install -r /OIPA/test_requirements.txt
+    sudo -u oipa echo "source ~/.env/bin/activate" >> .bashrc
 
-build & install php 5.5 (Not essential for OIPA, used for phpmyadmin)
+Next, create a database in mysql. 
 
-    http://www.brandonsavage.net/compiling-php-5-5-from-scratch/
+    mysql -u root -p
+    # type in the root password you set while installing mysql-server-5.6
+    CREATE USER 'oipa' IDENTIFIED BY 'yourpassword';
+    CREATE DATABASE IF NOT EXISTS oipa;
+    GRANT ALL PRIVILEGES ON oipa.* TO oipa@localhost IDENTIFIED BY 'oipa';
+    FLUSH PRIVILEGES;
+    EXIT;
 
-Dont install packages with "apt-get build-dep php5" Instead install all packages listed by that command except the mysql ones.
+Next, create a `local_settings.py` file in the `/OIPA/OIPA/` folder including at least these configurations;
 
- - addType in apache conf to recognize php files
- - create symlink -> ln -s /var/run/mysqld/mysqld.sock /tmp/mysql.sock
+    SECRET_KEY = '__SECRET_KEY__'
 
-build & install wsgi
-- http://www.rackspace.com/knowledge_center/article/ubuntu-hardy-modwsgi-installation starting at "mod_wsgi Installation: Building and installing mod_wsgi from source"
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.contrib.gis.db.backends.mysql',
+            'NAME': 'oipa',
+            'USER': 'oipa',
+            'PASSWORD': 'yourpassword',
+            'HOST': '127.0.0.1',
+            'OPTIONS': {
+                'init_command': 'SET storage_engine=INNODB;',
+            }
+        },
+    }
+    
+    STATIC_URL = '/static/'
+    
+    RQ_QUEUES = {
+        'default': {
+            'HOST': 'localhost',
+            'PORT': 6379,
+            'DB': 0,
+        },
+        'parser': {
+            'HOST': 'localhost',
+            'PORT': 6379,
+            'DB': 0,
+        }
+    }
 
-build & install geos
- - as described here: https://docs.djangoproject.com/en/dev/ref/contrib/gis/install/geolibs/ -> use packages, not source, else use source version used in docs
+Next, sync the database, and create a user.
 
-build & install Redis
+    # Run syncdb
+    sudo -u oipa .env/bin/python /OIPA/manage.py syncdb --noinput
+    sudo -u oipa .env/bin/python /OIPA/manage.py loaddata /OIPA/etc/superuser.json
 
-    apt-get install tcl8.5
-    wget http://download.redis.io/releases/redis-2.8.12.tar.gz
-    tar xzf redis-2.8.12.tar.gz
-    cd redis-2.8.12
-    make
-    make test
-    make install
-    cd utils
-    .install_server.sh
 
-start redis:
+Next, set up nginx/apache to your preferences and run OIPA on it. For guidelines on how to do this with nginx/uwsgi see [this page](http://uwsgi-docs.readthedocs.org/en/latest/tutorials/Django_and_nginx.html)
 
-    service redis_6379 start
 
+
+
+
+
+Note; a full install script will be available soon. 
