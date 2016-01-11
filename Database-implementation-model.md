@@ -1,1 +1,1 @@
-[[images/OIPA_db_model_2.1.png|alt=Database implementation model]]
+[ ![](images/OIPA_db_model_2.1.png) ](images/OIPA_db_model_2.1.png)
