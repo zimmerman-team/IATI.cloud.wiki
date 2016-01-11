@@ -1,1 +1,0 @@
-[[images/OIPADBmodelv0.3.png|alt=Database implementation model]]
