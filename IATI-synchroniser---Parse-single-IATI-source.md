@@ -1,1 +1,0 @@
-[[images/ScreenShot2014-04-22at4.47.06PM.png|alt=parse single iati source]]
