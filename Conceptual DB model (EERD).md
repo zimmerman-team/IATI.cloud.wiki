@@ -1,1 +1,0 @@
-[[images/EEROIPAv2105-02-14.png|alt=OIPA docs 1 Conceptual DB model (EERD)]]
