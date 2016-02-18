@@ -1,1 +1,0 @@
-[[images/ScreenShot2014-02-07at1.42.45AM.png|alt=geodata module]]
