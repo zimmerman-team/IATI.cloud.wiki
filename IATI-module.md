@@ -1,1 +1,0 @@
-[[images/ScreenShot2014-02-06at5.45.15PM.png|alt=IATI module]]
