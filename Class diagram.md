@@ -1,1 +1,0 @@
-[[images/ClassDiagram1.jpg|alt=class diagram]]
