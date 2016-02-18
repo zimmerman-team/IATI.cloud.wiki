@@ -1,1 +1,0 @@
-[[images/ScreenShot2014-02-07at1.43.23AM.png|alt=indicator module]]
