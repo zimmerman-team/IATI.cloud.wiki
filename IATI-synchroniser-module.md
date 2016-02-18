@@ -1,1 +1,0 @@
-[[images/ScreenShot2014-02-07at1.41.33AM.png|alt=IATI synchroniser module]]
