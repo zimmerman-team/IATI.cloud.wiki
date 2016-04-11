@@ -1,1 +1,1 @@
-Welcome to the OIPA wiki!
+Please refer to [http://docs.oipa.nl](http://docs.oipa.nl) for the latest documentation on OIPA.
