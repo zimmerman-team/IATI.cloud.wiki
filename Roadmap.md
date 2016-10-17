@@ -19,4 +19,19 @@ Enable all documents linked to all IATI actvities to be:
 
 1. Create an option to publish IATI to a CSV file
 
+#4 - Post API
+
+1. Activity standard publishing/posting
+2. Organisation standard publishing/posting
+3. Validation on points 1 & 2.
+4. Extended validation
+5. Custom ruleset validation
+
+#5 - Parser optimisation
+
+1. Parser speed
+2. Scheduler
+
+
+
 
