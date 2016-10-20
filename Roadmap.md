@@ -32,6 +32,14 @@ Enable all documents linked to all IATI actvities to be:
 1. Parser speed
 2. Scheduler
 
+#6 - API Authentication & authorisation
+
+1. Create usecase
+2. Find suitable technical solution
+
+
+
+
 
 
 
