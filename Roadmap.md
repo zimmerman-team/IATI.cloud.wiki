@@ -37,6 +37,11 @@ Enable all documents linked to all IATI actvities to be:
 1. Create usecase
 2. Find suitable technical solution
 
+#7 - Simple front-end for data interaction
+
+1. Searchbox
+2. Listed output w filters
+3. Advanced search
 
 
 
