@@ -43,6 +43,13 @@ Enable all documents linked to all IATI actvities to be:
 2. Listed output w filters
 3. Advanced search
 
+#8 - Communicate with IATI Datastore API (CKAN)
+
+1. Get
+2. Post
+3. Authorise etc.
+
+
 
 
 
