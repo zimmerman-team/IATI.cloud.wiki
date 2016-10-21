@@ -1,6 +1,6 @@
 # This is the roadmap for OIPA, the IATI data-engine.
 
-The roadmap contains items on our list of ideas and concepts we feel should be added to OIPA.
+The roadmap contains items on our list of ideas and concepts we feel should be added to OIPA. Order of roadmap does not represent importance.
 
 #1 - Docstore
 
