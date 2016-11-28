@@ -13,13 +13,13 @@ The IATI data parsing process take more than 12 Hours to get the whole data from
 
 By the end of this step the DocStore will be ready for validation in order to move forward to next step.
 
-># >Step 3 "Document Search Filter" - 2 days:
+># Step 3 "Document Search Filter" - 2 days:
 - Implement DocStore Categorization by doc Type (6 Houres).
 - Implement serach by Document title and doc type (6 Houres).
 - Tests and validation (4 Houres).
 
 First basic filter will be proposed. Enhanced features can be added if required.
 
-># >Step 4 Integration to OIPA Codebase and corrections- 2 days:
+># Step 4 Integration to OIPA Codebase and corrections- 2 days:
 - OIPA integration to DocStore verifications. The searched Docs should refer to IATI element oroginated from (6 Houres).
 - OIPA integration acceptance, discussion and enhancements proposals (10 Houres).
