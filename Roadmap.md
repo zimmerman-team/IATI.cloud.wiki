@@ -2,7 +2,7 @@
 
 The roadmap contains items on our list of ideas and concepts we feel should be added to OIPA. Order of roadmap does not represent importance.
 
-#1 - Docstore
+#1 - Docstore (Done, testing in Development)
 
 Enable all documents linked to all IATI actvities to be:
 
@@ -19,7 +19,7 @@ Enable all documents linked to all IATI actvities to be:
 
 1. Create an option to publish IATI to a CSV file
 
-#4 - Post API
+#4 - Post API (Done, testing in Development)
 
 1. Activity standard publishing/posting
 2. Organisation standard publishing/posting
@@ -27,7 +27,7 @@ Enable all documents linked to all IATI actvities to be:
 4. Extended validation
 5. Custom ruleset validation
 
-#5 - Parser optimisation
+#5 - Parser optimisation (Done, testing in Development)
 
 1. Parser speed
 2. Scheduler
@@ -43,7 +43,7 @@ Enable all documents linked to all IATI actvities to be:
 2. Listed output w filters
 3. Advanced search
 
-#8 - Communicate with IATI Registry API (CKAN)
+#8 - Communicate with IATI Registry API (CKAN) (Done, testing in Development)
 
 1. Get
 2. Post
