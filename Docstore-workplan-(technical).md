@@ -1,17 +1,40 @@
 # Docstore workplan (technical)
->##SPRINT 2 (Ongoing): 
+>##SPRINT 3 (Ongoing): 
+
+>#Step 1 "Document type filter" - 2 days
+- Add document type filter + unittest  - 8 Houres.
+- Combine document filter with serach results + unittest  - 8 Houres
+
+>#Step 2 "Add odt and xlsx" - 1.5 days
+- Add xlsx file type (Full text library doesn(t support xlsx type) - 8 Houres.
+- Add odt file type to collection task - 4 Houres
+
+>#Step 3 "HTML page content parsing" - 1.5 days
+- Parse HTML page text content - 8 Houres
+- Add html type to collection task- 4 Houres.
+
+>#Step 4 "Deployment, Tests and validation" - 1 days
+- Tests and validation - 8 Houres.
+
+Previous Steps:
+>##SPRINT 2 (Closed): 
 >#Step 1 "DocStore Build and Error Management" - 2 days
 - Docstore Build and errors monitoring - 8 Houres.
 - Docstore Document Models creation and population - 8 Houres
+
+Status update: Finished on 09 Dec.
 
 >#Step 2 "Docstore New End Point and indexing" - 2 days
 - New End point creation (views and Serializers) - 8 Houres
 - Documents indexes creation - 8 Houres.
 
+Status update: Finished on 13 Dec.
+
 >#Step 3 "Deployment, Tests and validation" - 1 days
 - Tests and validation - 8 Houres.
 
-Previous Steps:
+Status update: Finished on 16 Dec. Additional tasks: Add unittest, xls and doc/docx file types
+  
 >##SPRINT 1 (Closed):
 ># Step 1 "DocStore Creation" - 2 days:
 - IATI Source Analysis and Sample file identification (4 Hours).
