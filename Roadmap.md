@@ -54,7 +54,7 @@ Enable all documents linked to all IATI actvities to be:
 1. Sync XML data from the IATI Registry to native OIPA XML store
 2. Use native OIPA XML store as pickup point for OIPA
 
-#10 - XML snapshot of native XML Store
+#10 - XML snapshot of native XML Store (Done, as part of the .Torrent creation)
 
 1. Provide option for dated snapshots of IATI OIPA XML Store (monthly whatever)
 
