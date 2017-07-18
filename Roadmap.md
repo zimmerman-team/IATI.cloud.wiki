@@ -15,9 +15,9 @@ Enable all documents linked to all IATI actvities to be:
 
 1. include more filters to OIPA
 
-#3 - IATI-XML-2-CSV
+~~#3 - IATI-XML-2-CSV~~
 
-1. Create an option to publish IATI to a CSV file
+~~1. Create an option to publish IATI to a CSV file~~
 
 #4 - Post API (Done, testing in Development)
 
