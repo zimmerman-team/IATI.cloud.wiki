@@ -2,14 +2,14 @@
 
 The roadmap contains items on our list of ideas and concepts we feel should be added to OIPA. Order of roadmap does not represent importance.
 
-#1 - Docstore (Done, testing in Development)
+~~#1 - Docstore (Done, testing in Development)
 
 Enable all documents linked to all IATI actvities to be:
 
 1. indexed based on meta;
 2. set as filter (document);
 3. set as subfilter (type of document);
-4. index pdf files and render the content as a blob linked to the actvitity that carried to URI's to specific documents.
+4. index pdf files and render the content as a blob linked to the actvitity that carried to URI's to specific documents.~~
 
 #2 - Filters
 
