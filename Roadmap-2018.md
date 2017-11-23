@@ -2,12 +2,13 @@
 
 The roadmap contains items on our list of ideas and concepts we feel should be added to OIPA. Order of roadmap does not represent importance.
 
-#0 - Migrations, testing & documentation
+#0 - General ideas & must haves
 
-1. Python to Version 3
-2. Review current packages
-3. Improve UNIT tests
-4. Documentation
+1. Python to Version 3 (Migrations)
+2. Review current packages (Migrations)
+3. Improve UNIT tests (testing)
+4. Documentation (*)
+5. 
 
 #1 - General optimisation: NEED FOR SPEED
 
