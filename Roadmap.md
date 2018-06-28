@@ -4,15 +4,15 @@ The roadmap contains items on our list of ideas and concepts we feel should be a
 
 #0 - General ideas & must haves
 
-1. Python to Version 3 (Migrations)
-2. Review current packages (Migrations)
-3. Improve UNIT tests (testing)
-4. Documentation (*)
-5. 
+_**1. Python to Version 3 (Migrations) DONE**_
+**2. Review current packages (Migrations) DONE**
+**3. Improve UNIT tests (testing) DONE**
+4. Documentation (*) IN PROGRESS
+5. Monitoring
 
 #1 - General optimisation: NEED FOR SPEED
 
-1. Changing current infrastructure: general review (specs, diagrams)
+1. Changing current infrastructure: general review (specs, diagrams) IN PROGRESS
 2. Search - case: replace current search with Index based search. Provide analysis on how search & filtering currently works and how we would like to work in 2018, either via optimisation or rewrite/replace search functions/tools.
 
 #2 - Optimise OIPA filtering: a more generic approach
