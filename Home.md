@@ -7,3 +7,6 @@ Please refer to [http://docs.oipa.nl](http://docs.oipa.nl) for the latest docume
 
 ## Roadmap
 We do keep a [https://github.com/zimmerman-zimmerman/OIPA/wiki/Roadmap-2018](roadmap) on this WIKI.
+
+## IATI Datastore
+We keep a [https://github.com/zimmerman-zimmerman/OIPA/wiki/IATI-Datastore](page) on OIPA work related to the IAIT Datastore.
