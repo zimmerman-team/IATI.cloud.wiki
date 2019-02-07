@@ -3,16 +3,16 @@ Returns a list of IATI Activities available
 ### Request parameters
 
 * **activity_id** (optional): Comma separated list of activity id's.
-* activity_scope (optional): Comma separated list of iso2 country codes.
-* recipient_country (optional): Comma separated list of iso2 country codes.
-* recipient_region (optional): Comma separated list of region codes.
-* sector (optional): Comma separated list of 5-digit sector codes.
-* sector_category (optional): Comma separated list of 3-digit sector codes.
-* reporting_organisation (optional): Comma separated list of reporting organisation IATI identifiers.
-* participating_organisation (optional): Comma separated list of organisation id's.
-* total_budget_value_lte (optional): Less then or equal total budget value
-* total_budget_value_gte (optional): Greater then or equal total budget value
-* total_child_budget_value_lte (optional): Less then or equal total child budget value
+* **activity_scope** (optional): Comma separated list of iso2 country codes.
+* **recipient_country** (optional): Comma separated list of iso2 country codes.
+* **recipient_region** (optional): Comma separated list of region codes.
+* **sector** (optional): Comma separated list of 5-digit sector codes.
+* **sector_category** (optional): Comma separated list of 3-digit sector codes.
+* **reporting_organisation_identifier** (optional): Comma separated list of reporting organisation IATI identifiers.
+* **participating_organisation** (optional): Comma separated list of organisation id's.
+* **total_budget_value_lte** (optional): Less then or equal total budget value
+* **total_budget_value_gte** (optional): Greater then or equal total budget value
+* _total_child_budget_value_lte_ (optional): Less then or equal total child budget value
 * total_child_budget_value_gte (optional): Greater then or equal total child budget value
 * planned_start_date_lte (optional): Date in YYYY-MM-DD format, returns activities earlier or equal to the given activity date.
 * planned_start_date_gte (optional): Date in YYYY-MM-DD format, returns activities later or equal to the given activity date.
