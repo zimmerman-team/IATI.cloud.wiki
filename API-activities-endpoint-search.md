@@ -18,5 +18,5 @@ q_fields=iati_identifier,title,description
 
 By default, search only return results if the result resembles a full word. This can be altered through the q_lookup parameter. Options for this parameter are:
 
-* exact (default): Only return results when the query hit is a full word.
-* startswith: Also returns results when the word stars with the query.
+* **exact** (default): Only return results when the query hit is a full word.
+* **startswith**: Also returns results when the word stars with the query.
