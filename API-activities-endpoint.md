@@ -32,3 +32,8 @@ Returns a list of IATI Activities available
 * **related_activity_sector_category** (optional): Comma separated list of 3-digit sector codes.
 * **transaction_provider_activity** (optional): Comma separated list of activity id's.
 * **transaction_date_year** (optional): Comma separated list of years in which the activity should have transactions.
+
+### Aggregations
+At the moment it does not allow for direct aggregations on this endpoint.
+
+The /activities/aggregations endpoint can be used for activity based aggregations.
