@@ -1,3 +1,5 @@
+# About OIPA
+
 OIPA extracts all published IATI XML files from the IATI Registry and stores them in a PostgreSQL database, that you can access using a RESTful API.
 
 # OIPA administrative interface 
