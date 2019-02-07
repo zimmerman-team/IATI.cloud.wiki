@@ -17,8 +17,8 @@ API request has to include aggregations parameter.
 
 This parameter controls result aggregations and can be one or more (comma separated values) of:
 
-### target Indicator period target. Currently breaks on non number results.
-### actual Indicator period actual. Currently breaks on non number results.
+* target Indicator period target. Currently breaks on non number results.
+* actual Indicator period actual. Currently breaks on non number results.
 
 ### Request parameters
 
