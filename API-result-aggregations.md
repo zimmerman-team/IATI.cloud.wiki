@@ -8,8 +8,8 @@ API request has to include group_by parameter.
 
 This parameter controls result aggregations and can be one or more (comma separated values) of:
 
-**result_indicator_title**
-**result_title**
+* **result_indicator_title**
+* **result_title**
 
 ### Aggregation options
 
