@@ -9,4 +9,4 @@ Please refer to <a href=http://docs.oipa.nl> for the latest documentation</a> on
 We keep a <a href=https://github.com/zimmerman-zimmerman/OIPA/wiki/Roadmap>roadmap</a> on this WIKI.
 
 ## IATI Datastore
-We keep an <a href=https://github.com/zimmerman-zimmerman/OIPA/wiki/IATI-Datastore> IATI-Datastore</a> page on OIPA work related to the IAIT Datastore.
+We keep an <a href=https://github.com/zimmerman-zimmerman/OIPA/wiki/IATI-Datastore> IATI-Datastore</a> page on OIPA work related to the IATI Datastore.
