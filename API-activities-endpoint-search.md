@@ -2,17 +2,17 @@ API request may include q parameter. This parameter controls text search and con
 
 By default, searching is performed on:
 
-* iati_identifier the IATI identifier
-* title narratives
-* description narratives
-* recipient_country recipient country code and name
-* recipient_region recipient region code and name
-* reporting_org ref and narratives
-* sector sector code and name
-* document_link url, category and title narratives
-* participating_org ref and narratives
+* **iati_identifier** the IATI identifier
+* **title** narratives
+* **description** narratives
+* **recipient_country** recipient country code and name
+* **recipient_region** recipient region code and name
+* **reporting_org** ref and narratives
+* **sector** sector code and name
+* **document_link** url, category and title narratives
+* **participating_org** ref and narratives
 
-To search on subset of these fields make use of the q_fields parameter, for example:
+To search on subset of these fields make use of the **q_fields** parameter, for example:
  
 q_fields=iati_identifier,title,description
 
