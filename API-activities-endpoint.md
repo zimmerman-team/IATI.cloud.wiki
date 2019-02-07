@@ -37,3 +37,9 @@ Returns a list of IATI Activities available
 At the moment it does not allow for direct aggregations on this endpoint.
 
 The /activities/aggregations endpoint can be used for activity based aggregations.
+
+### Result details
+
+Each item contains summarised information on the activity shown, including the URI to the activity detail(s), which contain all the activity information. To show more information in list view the fields parameter can be used. 
+
+For example; fields=activity_id,title,country,any_field.
