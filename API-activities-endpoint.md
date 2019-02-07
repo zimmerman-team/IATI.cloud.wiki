@@ -12,23 +12,23 @@ Returns a list of IATI Activities available
 * **participating_organisation** (optional): Comma separated list of organisation id's.
 * **total_budget_value_lte** (optional): Less then or equal total budget value
 * **total_budget_value_gte** (optional): Greater then or equal total budget value
-* _total_child_budget_value_lte_ (optional): Less then or equal total child budget value
-* total_child_budget_value_gte (optional): Greater then or equal total child budget value
-* planned_start_date_lte (optional): Date in YYYY-MM-DD format, returns activities earlier or equal to the given activity date.
-* planned_start_date_gte (optional): Date in YYYY-MM-DD format, returns activities later or equal to the given activity date.
-* actual_start_date_lte (optional): Date in YYYY-MM-DD format, returns activities earlier or equal to the given activity date.
-* actual_start_date_gte (optional): Date in YYYY-MM-DD format, returns activities later or equal to the given activity date.
-* planned_end_date_lte (optional): Date in YYYY-MM-DD format, returns activities earlier or equal to the given activity date.
-* planned_end_date_gte (optional): Date in YYYY-MM-DD format, returns activities later or equal to the given activity date.
-* actual_end_date_lte (optional): Date in YYYY-MM-DD format, returns activities earlier or equal to the given activity date.
-* actual_end_date_gte (optional): Date in YYYY-MM-DD format, returns activities later or equal to the given activity date.
-* activity_status (optional): Comma separated list of activity statuses.
-* hierarchy (optional): Comma separated list of activity hierarchies.
-* related_activity_id (optional): Comma separated list of activity ids. Returns a list of all activities mentioning these activity id's.
-* related_activity_type (optional): Comma separated list of RelatedActivityType codes.
-* related_activity_recipient_country (optional): Comma separated list of iso2 country codes.
-* related_activity_recipient_region (optional): Comma separated list of region codes.
-* related_activity_sector (optional): Comma separated list of 5-digit sector codes.
-* related_activity_sector_category (optional): Comma separated list of 3-digit sector codes.
-* transaction_provider_activity (optional): Comma separated list of activity id's.
-* transaction_date_year (optional): Comma separated list of years in which the activity should have transactions.
+* **total_child_budget_value_lte** (optional): Less then or equal total child budget value
+* **total_child_budget_value_gte** (optional): Greater then or equal total child budget value
+* **planned_start_date_lte** (optional): Date in YYYY-MM-DD format, returns activities earlier or equal to the given activity date.
+* **planned_start_date_gte** (optional): Date in YYYY-MM-DD format, returns activities later or equal to the given activity date.
+* **actual_start_date_lte** (optional): Date in YYYY-MM-DD format, returns activities earlier or equal to the given activity date.
+* **actual_start_date_gte** (optional): Date in YYYY-MM-DD format, returns activities later or equal to the given activity date.
+* **planned_end_date_lte** (optional): Date in YYYY-MM-DD format, returns activities earlier or equal to the given activity date.
+* **planned_end_date_gte** (optional): Date in YYYY-MM-DD format, returns activities later or equal to the given activity date.
+* **actual_end_date_lte** (optional): Date in YYYY-MM-DD format, returns activities earlier or equal to the given activity date.
+* **actual_end_date_gte** (optional): Date in YYYY-MM-DD format, returns activities later or equal to the given activity date.
+* **activity_status** (optional): Comma separated list of activity statuses.
+* **hierarchy** (optional): Comma separated list of activity hierarchies.
+* **related_activity_id** (optional): Comma separated list of activity ids. Returns a list of all activities mentioning these activity id's.
+* **related_activity_type** (optional): Comma separated list of RelatedActivityType codes.
+* **related_activity_recipient_country** (optional): Comma separated list of iso2 country codes.
+* **related_activity_recipient_region** (optional): Comma separated list of region codes.
+* **related_activity_sector** (optional): Comma separated list of 5-digit sector codes.
+* **related_activity_sector_category** (optional): Comma separated list of 3-digit sector codes.
+* **transaction_provider_activity** (optional): Comma separated list of activity id's.
+* **transaction_date_year** (optional): Comma separated list of years in which the activity should have transactions.
