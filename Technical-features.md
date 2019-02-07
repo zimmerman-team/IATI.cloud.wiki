@@ -6,17 +6,17 @@ It allows the user the control the data flowing into the application. Essentiall
 
 The administrative interface guides to user to the following options:
 
-1. IATI Management, allowing the user to manage imported IATI codelists, publishers and all the links to the IATI XML sources provided by the publishers.
+1. **IATI Management**, allowing the user to manage imported IATI codelists, publishers and all the links to the IATI XML sources provided by the publishers.
 
-2. IATI organisation standard, a list of all the organisations referenced by the publishers.
+2. **IATI organisation standard**, a list of all the organisations referenced by the publishers.
 
-3. Geographic data contains all the relevant geo information (such as countries and related ISO2 codes)
+3. **Geographic data** contains all the relevant geo information (such as countries and related ISO2 codes)
 
-4. Exchange rates in not a native IATI feature as such but was created as a feature to harmonise activities over a single currency. The exchange rates are based on IMF currency exchange rates.
+4. **Exchange rates** in not a native IATI feature as such but was created as a feature to harmonise activities over a single currency. The exchange rates are based on IMF currency exchange rates.
 
-5. Authentication and Authorization (Django native non OIPA options)
+5. **Authentication and Authorization** (Django native non OIPA options)
 
-6. Sites (Django native non OIPA option)
+6. **Sites** (Django native non OIPA option)
 
 and in the top bar the user will find the option 'Task queue' which allows the user to plan queue related tasks and directly trigger queue related tasks. 
 
