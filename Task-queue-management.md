@@ -2,16 +2,35 @@
 
 It allows the user the control a set of task designed to manage ETL. A user can either add a new task without a cron job (directly effecting the system) or the user can add a task with a cron job (a scheduled task.
 
-### New non scheduled tasks
+### **Non scheduled** tasks
 ![](https://user-images.githubusercontent.com/961036/52486134-a691df80-2bba-11e9-8b73-160ad9ec68a7.png)
 
-This provides the user with the following options:
+The tasks have been grouped into a different set:
+
+**Registry synchronisation tasks**
+* Perform initial tasks
+* Update codelists from IATI registry
+* Add new sources from IATI Registry
+
+**Parse Tasks**
+* Add new sources from IATI Registry and parse all sources
+* Parse all IATI source currently in OIPA
+* Parse all sources from a publisher
+
+**Force parse tasks**
+* Force parse all IATI sources currently in OIPA
+* Force parse all sources from a publisher
+
+**Dataset management tasks**
+* Find and replace dataset URL's
 
 
 
 
 
-### Scheduled tasks
+
+
+### **Scheduled** tasks
 ![](https://user-images.githubusercontent.com/961036/52486214-d345f700-2bba-11e9-8716-d5e79646295e.png)
 
 This provides the user with the following options:
