@@ -1,3 +1,3 @@
 ## Geographic data
 
-It allows the user the control the data flowing into the application. Essentially OIPA allows a user to extract all the publishers and their related XML files -activity and organisation files- and parse them into OIPA as separate objects. Stored objects are accessible via the [Django REST framework](https://www.django-rest-framework.org/). You can find [the datamodel here.](https://github.com/zimmerman-zimmerman/OIPA/wiki/Datamodel)
+This part provides the user an overview of all available geographic data. Mainly a container view for countries. This is populated once the codelist Task has been executed.
