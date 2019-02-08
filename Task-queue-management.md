@@ -46,7 +46,7 @@ The tasks have been grouped into a different set:
 ## Scheduled tasks
 ![](https://user-images.githubusercontent.com/961036/52486214-d345f700-2bba-11e9-8716-d5e79646295e.png)
 
-This provides the user with the following options:
+This provides the user with the following options as above but with the options to set a timed interval to the task.
 
 
 
